@@ -69,5 +69,6 @@ This proposal outlines the ambitious goals of the P2M-Self-Distill project and t
 - https://huggingface.co/datasets/gsm8k
 - https://huggingface.co/datasets/lukaemon/mmlu
 - https://huggingface.co/datasets/openai_humaneval
+- https://github.com/haonan-li/CMMLU
 
 2. Unit tests: Not necessary right now. Make sure codes are readable and pass all the pre-commits.
