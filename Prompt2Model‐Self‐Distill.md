@@ -67,5 +67,6 @@ This proposal outlines the ambitious goals of the P2M-Self-Distill project and t
 - https://github.com/Farama-Foundation/miniwob-plusplus
 - https://arxiv.org/abs/2303.17491
 - https://sciworld.apps.allenai.org/
+- https://huggingface.co/datasets/gsm8k
 
 2. 
