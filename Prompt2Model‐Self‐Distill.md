@@ -12,7 +12,7 @@ Create new inputs based on instructions and a selected dataset.
 
 - Utilizes diverse prompts, incorporating examples from the dataset for relevance.
 - Gradually generates inputs with higher temperature settings, a key focus.
-- Importantly, it continuously adds new examples from selected dataset without fine-tuning.
+- Importantly, it continuously adds new examples from selected datasets without fine-tuning.
 
 ### OutputAnnotator
 
@@ -62,5 +62,10 @@ This proposal outlines the ambitious goals of the P2M-Self-Distill project and t
 ## TBD
 
 1. Benchmark: Which benchmark are we gonna choose, except for the initial tasks?
-- Have some basic performance, i.e. >= 30%?
-- 
+- Have some basic performance, i.e., >= 30%?
+- https://webarena.dev/
+- https://github.com/Farama-Foundation/miniwob-plusplus
+- https://arxiv.org/abs/2303.17491
+- https://sciworld.apps.allenai.org/
+
+2. 
