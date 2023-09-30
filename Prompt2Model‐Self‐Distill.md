@@ -58,3 +58,9 @@ Our dedicated team comprises:
 - TBD
 
 This proposal outlines the ambitious goals of the P2M-Self-Distill project and the essential components driving its success.
+
+## TBD
+
+1. Benchmark: Which benchmark are we gonna choose, except for the initial tasks?
+- Have some basic performance, i.e. >= 30%?
+- 
