@@ -52,7 +52,6 @@ Our dedicated team comprises:
 
 - Vijay
 - Chenyang
-- Mingdao
 - Sherry
 - Graham
 - TBD
